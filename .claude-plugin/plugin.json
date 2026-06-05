@@ -1,0 +1,12 @@
+{
+  "name": "pacebar",
+  "displayName": "PaceBar",
+  "version": "0.1.0",
+  "description": "A 0→100 focus & money-discipline bar wired into your Claude Code session. It interviews you about your goal, builds a plan, tracks progress, flags drift, and keeps you on revenue-generating work.",
+  "author": {
+    "name": "Christoffer Nyrén"
+  },
+  "license": "MIT",
+  "keywords": ["statusline", "productivity", "focus", "goals", "money", "hooks"],
+  "hooks": "./hooks/hooks.json"
+}

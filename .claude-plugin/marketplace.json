@@ -1,0 +1,16 @@
+{
+  "name": "pacebar",
+  "owner": {
+    "name": "Christoffer Nyrén"
+  },
+  "description": "PaceBar — a focus & money-discipline statusline for Claude Code.",
+  "plugins": [
+    {
+      "name": "pacebar",
+      "source": ".",
+      "description": "0→100 focus & money bar: goal interview, plan tracking, drift + revenue alerts.",
+      "category": "productivity",
+      "keywords": ["statusline", "focus", "goals", "money"]
+    }
+  ]
+}

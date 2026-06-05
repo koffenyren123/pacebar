@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/pace.js\" hook session-start",
+            "timeout": 15,
+            "statusMessage": "PaceBar: loading goal"
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/scripts/pace.js\" hook user-prompt",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
