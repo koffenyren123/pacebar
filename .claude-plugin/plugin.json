@@ -6,6 +6,8 @@
   "author": {
     "name": "Christoffer Nyrén"
   },
+  "homepage": "https://github.com/koffenyren123/pacebar",
+  "repository": "https://github.com/koffenyren123/pacebar",
   "license": "MIT",
   "keywords": ["statusline", "productivity", "focus", "goals", "money", "hooks"],
   "hooks": "./hooks/hooks.json"

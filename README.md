@@ -35,7 +35,7 @@ State is stored per project under `~/.pacebar/state/`. Each repo gets its own 0â
 ## Install
 
 ```text
-/plugin marketplace add christoffernyren/pacebar
+/plugin marketplace add koffenyren123/pacebar
 /plugin install pacebar@pacebar
 /pacebar:setup
 ```
@@ -47,7 +47,7 @@ overwrite it** â€” it backs up your settings and lets you replace it or chain bo
 Prefer the command line?
 
 ```bash
-git clone https://github.com/christoffernyren/pacebar
+git clone https://github.com/koffenyren123/pacebar
 bash pacebar/install.sh --statusline   # add --force only if replacing an existing statusline
 ```
 
