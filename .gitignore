@@ -2,3 +2,22 @@ node_modules/
 *.log
 .DS_Store
 .pacebar/
+
+# --- säkerhetsblock tillagt inför datorombyte 2026-08-23 ---
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+dist/
+build/
+.next/
+.env
+.env.*
+!.env.example.template
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.wrangler/state/
